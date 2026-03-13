@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\GestionDEcole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2735B8D-55E6-7624-75AA-26BE725230D2}|GestionDEcole\\GestionDEcole.csproj|c:\\users\\admin\\source\\repos\\gestiondecole\\gestiondecole\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2735B8D-55E6-7624-75AA-26BE725230D2}|GestionDEcole\\GestionDEcole.csproj|solutionrelative:gestiondecole\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2735B8D-55E6-7624-75AA-26BE725230D2}|GestionDEcole\\GestionDEcole.csproj|c:\\users\\admin\\source\\repos\\gestiondecole\\gestiondecole\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2735B8D-55E6-7624-75AA-26BE725230D2}|GestionDEcole\\GestionDEcole.csproj|solutionrelative:gestiondecole\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GestionDEcole\\GestionDEcole\\Note.cs",
+              "RelativeDocumentMoniker": "GestionDEcole\\Note.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GestionDEcole\\GestionDEcole\\Note.cs",
+              "RelativeToolTip": "GestionDEcole\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:32:46.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inscription.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\GestionDEcole\\GestionDEcole\\Inscription.cs",
+              "RelativeDocumentMoniker": "GestionDEcole\\Inscription.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\GestionDEcole\\GestionDEcole\\Inscription.cs",
+              "RelativeToolTip": "GestionDEcole\\Inscription.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:27:15.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
